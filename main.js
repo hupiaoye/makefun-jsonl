@@ -1,1 +1,0 @@
-const fs=require('fs');let out=[];for(const l of fs.readFileSync(process.argv[2],'utf8').split('\n')){if(!l.trim())continue;try{const o=JSON.parse(l);if(o&&typeof o==='object'&&!Array.isArray(o))out.push(l)}catch{}}process.stdout.write(out.join('\n')+(out.length?'\n':''));
